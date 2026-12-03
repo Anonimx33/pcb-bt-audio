@@ -16,9 +16,10 @@
 		(stroke
 			(width 0.1524)
 			(type solid)
+			(color 255 163 0 1)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 255 211 9 1.0000)
 		)
 		(uuid "15487a40-2410-41f0-9bf1-56f6882cd510")
 		(property "Sheetname" "Power"
@@ -39,10 +40,166 @@
 				(justify left top)
 			)
 		)
+		(pin "USB_DN" bidirectional
+			(at 53.34 46.99 0)
+			(uuid "1873a9e7-0763-40df-aead-1ea4d27b4b88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 53.34 41.91 0)
+			(uuid "4a066a90-19b7-454e-8aec-084099121963")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS_SENSE" bidirectional
+			(at 53.34 29.21 0)
+			(uuid "413a3acc-56ab-4807-98b9-e32b9795fe99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "pcb_bt_audio"
 				(path "/84bac6f1-1daf-4c1b-9aca-4d185b6f8531"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 54.61 114.3)
+		(size 26.67 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2e035e02-dc12-4a05-8764-c67ab173e383")
+		(property "Sheetname" "sensors"
+			(at 54.61 113.5884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 54.61 141.5546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_bt_audio"
+				(path "/84bac6f1-1daf-4c1b-9aca-4d185b6f8531"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 92.71 22.86)
+		(size 26.67 59.69)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "92e2dcd4-b95c-4205-a525-a85d3b60cb0f")
+		(property "Sheetname" "ESP32"
+			(at 92.71 22.1484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32.kicad_sch"
+			(at 92.71 83.1346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_bt_audio"
+				(path "/84bac6f1-1daf-4c1b-9aca-4d185b6f8531"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 143.51 25.4)
+		(size 22.86 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9a3cf2e2-4809-4550-b942-1616701163ca")
+		(property "Sheetname" "audio"
+			(at 143.51 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio.kicad_sch"
+			(at 143.51 81.8646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_bt_audio"
+				(path "/84bac6f1-1daf-4c1b-9aca-4d185b6f8531"
+					(page "4")
 				)
 			)
 		)

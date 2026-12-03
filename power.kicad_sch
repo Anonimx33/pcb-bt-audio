@@ -2319,6 +2319,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 228.6 124.46)
@@ -2363,6 +2464,12 @@
 		(uuid "43ef5333-c5b9-4854-836b-7153cbfda488")
 	)
 	(junction
+		(at 63.5 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e30204c-56dd-4907-a225-9c220a89a110")
+	)
+	(junction
 		(at 242.57 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2379,6 +2486,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a95d824-c86f-43e6-b4d1-148f773a8ed0")
+	)
+	(junction
+		(at 96.52 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73996753-fcca-41b7-8504-ec00c767f884")
 	)
 	(junction
 		(at 243.84 68.58)
@@ -2415,6 +2528,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9b74319-4cfa-48db-9981-74a0ef7537c3")
+	)
+	(junction
+		(at 124.46 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c60856e7-e4e2-4896-a6c1-7ff48f965407")
 	)
 	(junction
 		(at 78.74 83.82)
@@ -2462,7 +2581,17 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 71.12) (xy 93.98 71.12)
+			(xy 124.46 71.12) (xy 130.81 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0084185c-c8f8-4f36-a486-597f93225f7b")
+	)
+	(wire
+		(pts
+			(xy 100.33 71.12) (xy 96.52 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2612,7 +2741,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 83.82) (xy 83.82 83.82)
+			(xy 78.74 83.82) (xy 85.09 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2729,6 +2858,16 @@
 			(type default)
 		)
 		(uuid "63f35695-8559-4bb6-a1f3-df95609b210e")
+	)
+	(wire
+		(pts
+			(xy 96.52 71.12) (xy 93.98 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "689d02b8-1e32-4c05-b2d5-2ce39b6e1112")
 	)
 	(wire
 		(pts
@@ -3132,7 +3271,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 71.12) (xy 130.81 71.12)
+			(xy 113.03 71.12) (xy 124.46 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3152,7 +3291,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 91.44) (xy 83.82 91.44)
+			(xy 78.74 91.44) (xy 86.36 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3179,29 +3318,29 @@
 			)
 			(justify left)
 		)
-		(uuid "2ebd97bd-4bc2-4932-8c44-784147bd30b6")
-	)
-	(hierarchical_label "USB_DN"
-		(shape bidirectional)
-		(at 83.82 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7c30013c-c4de-4a3c-9312-2a9ed66a1bca")
+		(uuid "508c0ea1-2ab5-4a80-a058-0976b297d64c")
 	)
 	(hierarchical_label "USB_DP"
 		(shape bidirectional)
-		(at 83.82 91.44 0)
+		(at 86.36 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "aa33f4bd-ee3d-4235-98de-aee0ee2f5f57")
+		(uuid "78ac6c32-f858-46d6-8b57-22197100028a")
+	)
+	(hierarchical_label "USB_DN"
+		(shape bidirectional)
+		(at 85.09 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fc4117c7-30a8-4027-b625-0ffde15db64b")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -3231,7 +3370,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 229.5652 135.89 0)
 			(effects
 				(font
@@ -3301,7 +3440,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 145.7452 138.43 0)
 			(effects
 				(font
@@ -3369,7 +3508,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
 			(at 96.52 69.85 0)
 			(effects
 				(font
@@ -3440,7 +3579,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 131.7752 78.74 0)
 			(effects
 				(font
@@ -3477,6 +3616,73 @@
 			(project "pcb_bt_audio"
 				(path "/84bac6f1-1daf-4c1b-9aca-4d185b6f8531/15487a40-2410-41f0-9bf1-56f6882cd510"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 63.5 109.22 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1507ab8e-aa3c-4c7d-a317-54d997bda525")
+		(property "Reference" "#FLG03"
+			(at 65.405 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 67.31 109.2199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 63.5 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 63.5 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "024be89b-e338-40e8-bec4-28a1b3f1c325")
+		)
+		(instances
+			(project "pcb_bt_audio"
+				(path "/84bac6f1-1daf-4c1b-9aca-4d185b6f8531/15487a40-2410-41f0-9bf1-56f6882cd510"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -3850,7 +4056,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127 126.492 90)
 			(effects
 				(font
@@ -3920,7 +4126,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.842 134.62 90)
 			(effects
 				(font
@@ -4255,7 +4461,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 204.1652 80.01 0)
 			(effects
 				(font
@@ -4325,7 +4531,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 121.158 82.55 90)
 			(effects
 				(font
@@ -4464,7 +4670,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 113.538 82.55 90)
 			(effects
 				(font
@@ -4534,7 +4740,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 230.8352 80.01 0)
 			(effects
 				(font
@@ -4711,6 +4917,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 96.52 71.12 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cc56455c-e218-4794-9cbc-ad23efb82efd")
+		(property "Reference" "#FLG01"
+			(at 96.52 73.025 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 96.774 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 96.52 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 96.52 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2012b4c1-0417-4d0d-8c17-7fd5d14c1bb2")
+		)
+		(instances
+			(project "pcb_bt_audio"
+				(path "/84bac6f1-1daf-4c1b-9aca-4d185b6f8531/15487a40-2410-41f0-9bf1-56f6882cd510"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Linear:AMS1117-3.3")
 		(at 215.9 68.58 0)
 		(unit 1)
@@ -4807,7 +5078,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 67.31 86.36 0)
 			(effects
 				(font
@@ -4922,7 +5193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 244.8052 80.01 0)
 			(effects
 				(font
@@ -5031,6 +5302,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 124.46 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f11601dd-bf40-4f92-9d72-900a444c1865")
+		(property "Reference" "#FLG02"
+			(at 124.46 69.215 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 124.46 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 124.46 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 124.46 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1ca18d53-b2a4-49bb-847b-d16e847bf79b")
+		)
+		(instances
+			(project "pcb_bt_audio"
+				(path "/84bac6f1-1daf-4c1b-9aca-4d185b6f8531/15487a40-2410-41f0-9bf1-56f6882cd510"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 191.77 86.36 0)
 		(unit 1)
@@ -5124,7 +5461,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 192.7352 80.01 0)
 			(effects
 				(font
@@ -5194,7 +5531,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 243.5352 135.89 0)
 			(effects
 				(font
@@ -5262,7 +5599,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 110.49 72.898 90)
 			(effects
 				(font
